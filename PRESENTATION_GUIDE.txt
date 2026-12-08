@@ -1,0 +1,21 @@
+Currency Converter presentation
+
+Edit these values near the top of build_currency_presentation.py:
+- STUDENT and STUDENT_RU: student name
+- GROUP: group name
+- FIGMA_URL: Figma design link
+- LIVE_WEBSITE_URL: deployed website address (leave as None until one exists)
+
+To regenerate the files, install the Python packages if needed:
+python -m pip install python-pptx pillow reportlab qrcode[pil]
+
+Run:
+python build_currency_presentation.py
+
+The script writes Currency_Converter_Presentation.pptx and
+Currency_Converter_Presentation.pdf in this folder.
+
+The GitHub repository address currently mentioned in older project materials
+returns 404. Replace it only after confirming the correct public URL.
+The supplied Figma URL returned 404 during verification; check that sharing is
+enabled before presenting the design QR code.

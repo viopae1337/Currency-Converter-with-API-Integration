@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35995454/README.md)
 # Currency Converter — Arsen Nurel (CSC 25 A)
 
 Это мой учебный проект: веб-страница для перевода суммы из одной валюты в другую. Курсы загружаются из Open ER API. Для запроса используется публичный адрес API, поэтому API-ключ в этом проекте не нужен.
